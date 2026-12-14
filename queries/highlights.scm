@@ -126,7 +126,7 @@
 
 (
   (value_name) @function.builtin
-  (#match? @function.builtin "^(raise(_notrace)?|failwith|invalid_arg)$")
+  (#match? @function.builtin "^(raise(_notrace)?|failwith|invalid_arg|continue|discontinue|perform)$")
 )
 
 ; Types
