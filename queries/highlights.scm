@@ -6,6 +6,8 @@
   "->" ";;" ":>" "+=" ":=" ".."
 ] @punctuation.delimiter
 
+[ "#" ] @punctuation.delimiter1
+
 ["|"] @punctuation.arm
 
 ["[" "]" "[|" "|]" "[<" "[>"] @punctuation.bracket
